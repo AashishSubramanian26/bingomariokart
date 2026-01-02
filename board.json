@@ -1,0 +1,39 @@
+{
+  "board": [
+    [
+      "Fall off the map",
+      "Backwards red shell hit",
+      "Hit someone with a red shell",
+      "Finish a race without touching grass",
+      "Dodge a Blue Shell"
+    ],
+    [
+      "Miss a Super Horn on a Blue Shell",
+      "Recover from falling off the map",
+      "Knock someone off the track",
+      "Dodge a Lightning",
+      "Get hit by two items back-to-back"
+    ],
+    [
+      "Get hit by Lightning",
+      "Hit someone with a green shell",
+      "Pass someone at the finish line",
+      "Use a Bullet Bill",
+      "Use Kamek and get hit by it"
+    ],
+    [
+      "Hit someone with both Fire and Ice in one race",
+      "Finish with the same number of coins as your placement",
+      "Finish a race with 0 coins",
+      "Get a podium finish",
+      "Use a Blooper"
+    ],
+    [
+      "Use Kamek",
+      "Start and finish in the same position",
+      "Shock every other player",
+      "Finish within 0.1 seconds of another racer",
+      "Finish a race with max coins"
+    ]
+  ]
+}
